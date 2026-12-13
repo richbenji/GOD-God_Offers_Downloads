@@ -1,6 +1,8 @@
 #!/bin/bash
 # Installe GOD dans ~/.local/share/GOD et crée un lanceur dans le menu.
-# Usage : ./install.sh [chemin/vers/GOD]   (par défaut : le fichier GOD à côté du script)
+# Usage : ./install.sh [chemin/vers/GOD]
+# Si GOD est au même endroit que le script, exécuter simplement ./install.sh
+# ex. ./install-binary.sh AppDir/usr/bin/GOD
 set -e
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"

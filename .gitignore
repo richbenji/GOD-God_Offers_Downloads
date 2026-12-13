@@ -149,3 +149,6 @@ AppDir/usr/bin/
 /GOD/resources/runtime/
 /binaire2compress/
 /GOD-linux-x86_64.tar.gz
+/binary.tar.gz
+/appimage2compress/
+/appimage.tar.gz

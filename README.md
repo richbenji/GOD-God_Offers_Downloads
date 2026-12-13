@@ -146,7 +146,7 @@ cd GOD-linux
 ./GOD
 
 # (Optional) Add GOD to your application launcher
-bash install-binary.sh [path/to/binary]
+bash install-binary.sh
 ```
 
 **Method 3: from source**
